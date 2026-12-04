@@ -10,17 +10,17 @@
 <text x="458" y="32" class="m s" text-anchor="end">BY BYTES</text>
 <path d="M22 44 H458" stroke="#2c3243" stroke-width="1"/>
 <text x="22" y="68" class="m k" fill="#ece6da">Python</text>
-<text x="458" y="68" class="m k" text-anchor="end">48.5%</text>
+<text x="458" y="68" class="m k" text-anchor="end">48.4%</text>
 <rect x="22" y="74" width="436" height="7" rx="3.5" fill="#1c2230"/>
-<rect x="22" y="74" width="0" height="7" rx="3.5" fill="#3572A5"><animate attributeName="width" values="0;211.4" dur="1.1s" begin="0.20s" fill="freeze"/></rect>
+<rect x="22" y="74" width="0" height="7" rx="3.5" fill="#3572A5"><animate attributeName="width" values="0;211.1" dur="1.1s" begin="0.20s" fill="freeze"/></rect>
 <text x="22" y="92" class="m k" fill="#ece6da">JavaScript</text>
-<text x="458" y="92" class="m k" text-anchor="end">24.7%</text>
+<text x="458" y="92" class="m k" text-anchor="end">24.8%</text>
 <rect x="22" y="98" width="436" height="7" rx="3.5" fill="#1c2230"/>
-<rect x="22" y="98" width="0" height="7" rx="3.5" fill="#f1e05a"><animate attributeName="width" values="0;107.8" dur="1.1s" begin="0.32s" fill="freeze"/></rect>
+<rect x="22" y="98" width="0" height="7" rx="3.5" fill="#f1e05a"><animate attributeName="width" values="0;108.3" dur="1.1s" begin="0.32s" fill="freeze"/></rect>
 <text x="22" y="116" class="m k" fill="#ece6da">HTML</text>
 <text x="458" y="116" class="m k" text-anchor="end">15.5%</text>
 <rect x="22" y="122" width="436" height="7" rx="3.5" fill="#1c2230"/>
-<rect x="22" y="122" width="0" height="7" rx="3.5" fill="#e34c26"><animate attributeName="width" values="0;67.8" dur="1.1s" begin="0.44s" fill="freeze"/></rect>
+<rect x="22" y="122" width="0" height="7" rx="3.5" fill="#e34c26"><animate attributeName="width" values="0;67.7" dur="1.1s" begin="0.44s" fill="freeze"/></rect>
 <text x="22" y="140" class="m k" fill="#ece6da">CSS</text>
 <text x="458" y="140" class="m k" text-anchor="end">7.8%</text>
 <rect x="22" y="146" width="436" height="7" rx="3.5" fill="#1c2230"/>
